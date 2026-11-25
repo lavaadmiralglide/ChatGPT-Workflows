@@ -132,3 +132,4 @@ export function validateWorkspaceAmendment(previous, options, live = true) {
   if (live) assert(digest(observe(previous, options, removed)) === digest(proof), 'repair evidence no longer matches the workspace or index');
   return { ...previous, workspace: proof.workspace, rule_baseline: ruleBaseline };
 }
+ 
