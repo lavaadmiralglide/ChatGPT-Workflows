@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "rule_version": "2026-12-07.5",
+  "scope": "core_workflow_full",
+  "path_base": "rule_root",
+  "repository_root_ref": "../..",
+  "repository_root_prefixes": [
+    ".github/",
+    "引用的外部工具/"
+  ],
+  "rules": [
+    {
+      "path_ref": ".github/scripts/Find-CodexThread.mjs",
+      "sha256": "78E06B389FC516D71754B5CBA3856478A300D9CD4EEC3AF1811DA855B985D441"
+    },
+    {
+      "path_ref": ".github/scripts/Find-CodexThread.py",
+      "sha256": "C497C0890224F5202660409C92F903AA942D6CA8D5329B56EF5A447804BF08B5"
+    },
+    {
+      "path_ref": ".github/scripts/HandoffControl.mjs",
+      "sha256": "F56CBC771342D6C2A6BC62D883EFFD832CAA0746F4F3A71B2D4B9778F92D84EA"
+    },
+    {
+      "path_ref": ".github/scripts/HandoffSeal.mjs",
+      "sha256": "B967D8033F84165D34DA20371D7CECCE3E8E75BDDED0A46FB6CF478115DA7775"
+    },
+    {
+      "path_ref": ".github/scripts/HandoffTransactionWorkspace.mjs",
+      "sha256": "15BF9AB43315B8A47B4D34571509A0570693C4B9E178C99CA4F899B3A7776CA4"
+    },
+    {
+      "path_ref": ".github/scripts/HandoffWorkspaceAmendment.mjs",
+      "sha256": "9A5D48E77A1CA9F3518A7D9339DAE74A473A5952F7BF0014588A2AE06E098D9F"
+    },
+    {
+      "path_ref": ".github/scripts/HandoffWorkspaceScope.mjs",
+      "sha256": "AF88300BEA4857FE0F1D06A88EA0FD1912705A7EB5AF56D36729301CA1462BEE"
+    },
+    {
+      "path_ref": ".github/scripts/Inspect-PrReviewPayload.mjs",
+      "sha256": "C76DC691EAF69A93C22D464969DD446AB579D95188F8875E6ACC136C22548758"
+    },
+    {
+      "path_ref": ".github/scripts/Inspect-QuotaProtection.mjs",
+      "sha256": "22FE531F09C747D289121CEAFD0904C7D6355AB5571F0865205C45507257D1D4"
+    },
+    {
+      "path_ref": ".github/scripts/Inspect-RuleRefresh.mjs",
+      "sha256": "8DCD66E392F26404FA951E5C02D3C7638A922DBBD5DC0D9E30B5E455A138F6F3"
+    },
+    {
+      "path_ref": ".github/scripts/Inspect-WorkspaceTracking.mjs",
+      "sha256": "0B731377DCC06CCEF1223F1A7EC21B42AFBBA35F99F2B01BA95BA14375652415"
+    },
+    {
+      "path_ref": ".github/scripts/Inspect-WorktreeLifecycle.mjs",
+      "sha256": "6BA5ED24BF587D1871C4AA88F2E7DAADC8F41BCAEF4A442EE0DE7D602581A815"
+    },
+    {
+      "path_ref": ".github/scripts/Mark-Handoff-Delivered.mjs",
+      "sha256": "7DC7F1DA62F6F8E99D8E32C7F253A836D6935E2AD98D515FA51474F40405C3D8"
+    },
+    {
+      "path_ref": ".github/scripts/Prepare-Handoff.mjs",
+      "sha256": "AD2E93C7FD53FD8F30E1B87ADC65B810AA545EF185C95CD720A85A6F7623C27D"
+    },
+    {
+      "path_ref": ".github/scripts/Query-HandoffAuthenticatedRef.mjs",
+      "sha256": "F780E36B39F0E0AE4CC7E71F83FD2E1242D8D5F5102107DF543A0BB9D3DB97F1"
+    },
+    {
+      "path_ref": ".github/scripts/Rebase-Handoff-Draft.mjs",
+      "sha256": "D024509286990AE040CE8E699808B7D04EAA2B139DDE30F3FEB5F41A08D5C570"
+    },
+    {
+      "path_ref": ".github/scripts/Receiver-State-Adoption.mjs",
+      "sha256": "BB3814AE0EAF346BE94616537687FE451B61D0E30610EBE199825CC202206DCE"
+    },
+    {
+      "path_ref": ".github/scripts/Recover-CommanderAuthority.mjs",
+      "sha256": "7E9FEF9029917CC35ED58D41A0A957557717AB89EEA513372875D38678D86D07"
+    },
+    {
+      "path_ref": ".github/scripts/Takeover-Handoff.mjs",
+      "sha256": "3212C669421E36A647D65F9DB3D4C8E7619C3D679DE5D8AB132881E2F6297CEF"
+    },
+    {
+      "path_ref": ".github/scripts/Test-OperatorManualReferences.mjs",
+      "sha256": "3C9FB8718E35DD49309F9572A1E1E73F0DB6C4975FE8B01C236A848ECFC6B377"
+    },
+    {
+      "path_ref": ".github/scripts/Verify-Handoff-Candidate.mjs",
+      "sha256": "D6E5E15E35A3B70F49FF1C164AA0FF8BC5CE937F6A9EBFEDED9EC4B1E14392AE"
+    },
+    {
+      "path_ref": "00-第二代工作流总览.md",
+      "sha256": "D6821C2925C3950569F5597FAD69FA4A50E23E3C8A26B4982549604827656A0B"
+    },
+    {
+      "path_ref": "01-操作者操作手册.md",
+      "sha256": "6F825A05A213169D2256B1E0AA3D3C8A9A7C77394CA36B36210284FBDDBACE7E"
+    },
+    {
+      "path_ref": "02-总指挥核心规则.md",
+      "sha256": "DD082B85A6C36B522CA31ECD3607ADC0A032C0FD432075DE356C8C55DD90C7E2"
+    },
+    {
+      "path_ref": "03-专项任务卡模板.md",
+      "sha256": "C8ACBD880DFC7AC23F8CD47AD3D4ED59B07CBE1E3BEF75CECA45D850133CFDEA"
+    },
+    {
+      "path_ref": "04-状态、目标变更与交接规范.md",
+      "sha256": "2A373759165A75FEE220C2604A5788A68B035BD9885DDA8AB06AEBAD7E525266"
+    },
+    {
+      "path_ref": "05-模型选择与资源策略.md",
+      "sha256": "3E3D18F91A5DC967646D5380FC05ACFBC796A59BD61C54A852017C291B1AF12F"
+    },
+    {
+      "path_ref": "06-复盘与优化规则.md",
+      "sha256": "CC58DA5D57FE10D95354CE0DFA890256FE74AD841079C20E3FB9B2C110DB3EBD"
+    },
+    {
+      "path_ref": "07-总指挥交接记录模板.md",
+      "sha256": "7E672A73E5B037573A37AE1697B48548A5F1002A54F77D033BE083D699BFDA6B"
+    },
+    {
+      "path_ref": "08-旧版兼容与迁移规范.md",
+      "sha256": "D23BF8D07E5FDF0ED3DCF61E0BAA80CA9F49C15A91828F72EFA46E65534D32BE"
+    },
+    {
+      "path_ref": "09-自动化授权与风险分级.md",
+      "sha256": "C1C572A601A0BDD07E0D59249A6186837FEAA56EE109CDDB78A2348F20030548"
+    },
+    {
+      "path_ref": "10-自动状态索引规范.md",
+      "sha256": "A1CF9BBA754F0AE26CA6D9B2846CE2CC352FB4A2C45DEEEA377F54E75562B5E0"
+    },
+    {
+      "path_ref": "11-操作者协作画像规范.md",
+      "sha256": "399ECD646650AA4E19432C9A9ED2EB04608A4A8255FEB55A440E4D56B08C9167"
+    },
+    {
+      "path_ref": "规则刷新广播包.md",
+      "sha256": "E63089341F016A74EEF7D6E64D20AAE69F534A8D5B751C306F2BBEF44C3234B8"
+    },
+    {
+      "path_ref": "规则刷新接收回执模板.md",
+      "sha256": "2D58B2EE857BAF03D72FCEAD1DDA28A0CE4561D031911DD8B63A5E0E8F1A2C02"
+    },
+    {
+      "path_ref": "引用的外部工具/外部工具目录.md",
+      "sha256": "9F2ECBE3565C5D3D51D8DB8CC2F0C26DC0C4F1CEC65F05135A98A0B4EB911E3B"
+    },
+    {
+      "path_ref": "引用的外部工具/外部工具自动对接规范.md",
+      "sha256": "544A3348DBB051F233CC5C69F705D8EB9C19C933E7BA7933368828E74F4D2355"
+    },
+    {
+      "path_ref": "总指挥轻量交接启动配置.md",
+      "sha256": "27468B79917CFF53508ABB7B9661D9663D3C6858971EFF8AD3A1F0A6B718B502"
+    },
+    {
+      "path_ref": "docs/AUTOMATED_TESTING_LESSONS.md",
+      "sha256": "30BC2F821C9D6D866A69C1CC4013A5B30C89D7C698ADBDD677AAD94214BE0F0B"
+    },
+    {
+      "path_ref": "docs/CROSS_SOFTWARE_COLLABORATION.md",
+      "sha256": "5D85A093C9D8C886948AC62F52A797E46F5F47CA520F63E7DA29B8A25377CBA0"
+    },
+    {
+      "path_ref": "docs/RESEARCH_SOURCES.md",
+      "sha256": "242EFA894EA43BB51FA6CE130704B3377B50DE2B5D8DF559C4F4A39AF12628D5"
+    },
+    {
+      "path_ref": "docs/DOCUMENT_REVIEW_STANDARD.md",
+      "sha256": "7FC4FCEB091EC3232EE5820692AB84CE25FC361A8B84030CA13439EB8F8D098C"
+    },
+    {
+      "path_ref": "docs/EXECUTION_AND_INDEPENDENT_REVIEW.md",
+      "sha256": "9EE0906D78966B3C3D3AD64DBF8E74CB8F63D6A153F39D827B503C3840AB75AE"
+    },
+    {
+      "path_ref": "templates/HANDOFF_STATE.schema.json",
+      "sha256": "7CF598BB0CA9CBCAC89CBC8B38BD463C2B751BFA03651E2434833DD31DE02EC1"
+    },
+    {
+      "path_ref": "templates/OPERATOR_MANUAL_REFERENCES.json",
+      "sha256": "B82EA89C6832240EA353E8E911404F039554DC5F41EE451EB43987E6AE23D8E1"
+    },
+    {
+      "path_ref": ".github/scripts/Receiver-Readiness.mjs",
+      "sha256": "64BAC80BB4C00B145FA77AE32C3B8A395703A4DA44CDF3B0ACC51A26B13C3F84"
+    },
+    {
+      "path_ref": ".github/scripts/Inspect-RepositoryValidationScope.mjs",
+      "sha256": "26DCC417486207DB67B2C22899A4325EF655C2E0E2CE741C190AC667E314774B"
+    },
+    {
+      "path_ref": ".github/scripts/Test-RepositoryValidationScope.mjs",
+      "sha256": "08C46299E13899B28000AA792E4584F01FC32CE2EED767790F8FA423499634EA"
+    }
+  ]
+}
