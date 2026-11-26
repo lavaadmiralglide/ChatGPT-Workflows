@@ -160,3 +160,4 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
     process.exitCode = ['READY', 'READY_WITH_RESTRICTIONS'].includes(output.status) && output.errors.length === 0 ? 0 : 1;
   }
 }
+ 
