@@ -88,3 +88,4 @@ Results are engineering guidance, not official thresholds or live status. Segmen
 Detailed reports and history can contain complete user input and local paths. They remain in `.local` and must not be published without review. ZIP files exclude private state. The service listens only on loopback and validates a random connection token. Exit does not stop other programs or Codex tasks. Preserve the analyzer’s integrity warnings; missing Token counts must not be treated as zero.
 
 <!-- README-SOURCE-SHA256: e2e35cda2a39894fe183605339d7b71b7e2cfbf9b117bb8f81cced4876dd78f9 -->
+ 
