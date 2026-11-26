@@ -293,3 +293,4 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   console.log(JSON.stringify(output, null, 2));
   if (output.result !== 'PASS') process.exitCode = output.result === 'PARTIAL' ? 2 : 1;
 }
+ 
