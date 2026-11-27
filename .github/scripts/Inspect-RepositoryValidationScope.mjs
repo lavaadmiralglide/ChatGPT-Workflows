@@ -126,3 +126,4 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   if (process.argv.slice(2).some(a => a !== '--additional-files')) { console.error('usage: node Inspect-RepositoryValidationScope.mjs [--additional-files]'); process.exitCode = 2; }
   else console.log(JSON.stringify(inspectRepositoryValidationScope(root, { additionalPaths: process.argv.includes('--additional-files') ? ['explicit'] : [] })));
 }
+ 
