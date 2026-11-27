@@ -185,3 +185,4 @@ check('actual branch rejects candidate mutation during checks (stub harness)',()
   const result=executeBranch();assert.notEqual(result.status,0);assert.match(result.stderr,/候选改变/);
 });
 console.log(`Repository validation scope: PASS (${count} cases; real Git/PowerShell selection and stubbed branch wiring; no remote or full-suite execution)`);
+ 
