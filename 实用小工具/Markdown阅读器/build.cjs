@@ -16,3 +16,4 @@ if (fs.existsSync(cn) && fs.existsSync(en)) {
   fs.writeFileSync(en, fs.readFileSync(en, 'utf8').replace(/README-SOURCE-SHA256: \S+/, 'README-SOURCE-SHA256: ' + hash));
 }
 console.log('Built offline assets. All documents are selected and read at runtime.');
+ 
