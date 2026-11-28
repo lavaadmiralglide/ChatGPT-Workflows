@@ -224,3 +224,4 @@ if ($cleanupProblems.Count -gt 0) { throw 'Startup test cleanup failed; evidence
 Assert-StartupCheck $testPassed 'Startup checks did not finish.'
 Write-Host "Session desk startup: PASS ($($checks.Count) checks; synthetic data only)"
 foreach ($check in $checks) { Write-Host "PASS: $check" }
+ 
