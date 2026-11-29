@@ -99,3 +99,4 @@ function Get-DeskMetadata([string]$CodexHome, [string[]]$Ids) {
     } catch {foreach($id in $Ids){$result[$id].projectFound=$false}}
     return $result
 }
+ 
