@@ -48,3 +48,4 @@ await new Promise((resolve, reject) => {
   child.stdin.write('{');
 });
 console.log(`PASS: ${checked} offline function/CLI cases; no host hook, inbox coverage or model recovery was tested`);
+ 
