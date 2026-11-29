@@ -37,3 +37,4 @@ export function assertGroupResult(group, names) {
   assert.ok(registered, 'Unknown handoff group: ' + group?.id);
   assert.deepEqual(names, registered.names, 'Expected exact case names and order for ' + group.id);
 }
+ 
