@@ -423,3 +423,4 @@ try {
   else console.error('Failure evidence retained: ' + temp);
 }
 console.log('Handoff seal: PASS (' + passed + ' cases)');
+ 
