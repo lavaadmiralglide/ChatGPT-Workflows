@@ -88,3 +88,4 @@ The scripts are released under this repository's [MIT License](../LICENSE).
 - [Tampermonkey: installing userscripts](https://www.tampermonkey.net/faq.php?q=Q102)
 - [Tampermonkey: importing and exporting scripts](https://www.tampermonkey.net/faq.php?locale=en&q=Q106)
 - [Chrome: enabling the User Scripts API](https://developer.chrome.com/docs/extensions/reference/api/userScripts)
+ 
