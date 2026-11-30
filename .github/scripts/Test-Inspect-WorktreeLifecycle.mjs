@@ -171,3 +171,4 @@ try {
   assert.equal(fs.existsSync(actual), false, 'fixture cleanup must complete');
 }
 console.log(`Worktree lifecycle inspector: PASS (${count} real Git/CLI cases and cleanup boundary checks; declarations never authorize deletion)`);
+ 
