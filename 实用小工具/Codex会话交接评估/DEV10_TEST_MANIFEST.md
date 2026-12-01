@@ -71,3 +71,4 @@ The test harness uses isolated synthetic data, headless Edge, and PowerShell 5.1
 发布前必须对这个精确 SHA-256 的 ZIP 做全新短路径、非同步目录解压；测试脚本必须与候选基线一致。结果文件中的数量必须为 47，且 `errors` 为空、`external` 为 0。任何 ZIP、脚本、运行时或存储位置变化都会使本轮结果失效，需重新运行。
 
 Before release, extract this exact ZIP into a fresh short non-synced directory and use a test script matching the candidate baseline. The result must contain count 47, empty `errors`, and `external` 0. A change to the ZIP, script, runtime, or storage location invalidates this result and requires a rerun.
+ 
