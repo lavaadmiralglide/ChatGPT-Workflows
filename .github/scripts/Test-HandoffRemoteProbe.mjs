@@ -258,3 +258,4 @@ for (const length of [40, 64]) check('credential echoed as a valid HEAD cannot e
   assert.throws(p.execute, error => !String(error).toLowerCase().includes('b'.repeat(length)));
 });
 console.log(`Remote probe: ${count} checks passed (no network or subprocesses).`);
+ 
