@@ -77,3 +77,4 @@ Default triggering, skipping, stopping, and recovery follow [shared contract sec
 Read the [invocation guide](调用指南.md), [cross-project reference](跨项目引用提示词.md), [activation card](角色激活卡模板.md), [personalization advice](个性化配置建议.md), and [feedback record](../角色经验与反馈记录.md) as needed. Trial baselines, preparation, and consumption still follow shared section 5, without a separate operator preparation template.
 
 <!-- README-SOURCE-SHA256: 594a7159123ecbb6bb8ff1867a6846c9fd5da405dbe134bdd6f8962060a1db51 -->
+ 
