@@ -104,4 +104,4 @@ Before upgrading, inspect status in the original run directory, confirm that the
 The self-test generates its own inputs, uses isolated `CODEX_HOME` and a local mock model endpoint, and reads no current credentials or real model channel. It reproduces a wrong answer with a zero CLI exit code, then shows same-turn continuation and independent arithmetic acceptance with zero business command executions. Other fixtures cover background and unknown results, denials, duplicate launches, changed checkers, no progress, cancellation, abnormal exit and existing hook compatibility. Mock tests do not prove real-model task quality, business algorithms, performance gains or all tool chains.
 
 A separate business-tool execution attempt was denied by local policy without permission relaxation; actual business-write end-to-end behavior remains unverified. Isolated events exercise lifecycle, pending and no-replay logic. Private evidence stays under ignored `.planning/continuation-guard-tests/`; run state and the unique registry stay under `.codex-manual-cache/task-continuation-guard/`. Do not distribute those private records.
- 
+  
