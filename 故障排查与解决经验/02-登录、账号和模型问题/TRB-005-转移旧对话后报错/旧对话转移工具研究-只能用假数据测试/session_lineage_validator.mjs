@@ -117,3 +117,4 @@ export async function validateExplicitSessionLineage(files) {
 
   return { sessionCount: sessions.length, referenceCount };
 }
+ 
