@@ -34,3 +34,4 @@ assert.throws(() => markDelivered(receiptPath, 'sample-project-commander-31', 'd
 fs.writeFileSync(artifactPath, Buffer.from('# tampered\n', 'utf8'));
 assert.throws(() => markDelivered(receiptPath, 'sample-project-commander-31', 'delivery-3', `${receiptPath}.tampered.json`), /artifact hash/);
 console.log('Mark handoff delivered: PASS (3 cases)');
+ 
