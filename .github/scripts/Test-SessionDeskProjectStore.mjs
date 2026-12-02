@@ -59,3 +59,4 @@ try {
 fs.writeFileSync(dbPath, 'Invalid synthetic database');
 check('');
 console.log('PASS: legacy JSON, current SQLite over stale JSON, live WAL rename, removed assignment, remote assignment, damaged SQLite');
+ 
